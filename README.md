@@ -20,8 +20,9 @@ Practice-set results (official checker, 10 cubes, par 14–16):
 - This solver, 5M nodes/cube: 636,474 — solutions 19–22 moves
 - This solver, 50M nodes/cube: 667,388 — solutions 18–21 moves, ~26 s total
 
-On short scrambles (5–8 moves) the solver's answers were verified against an
-independent optimal IDA* search.
+On short scrambles (5–8 moves) the solver's answers were checked against an
+independent optimal IDA* search: optimal on 11 of 12 (the one miss was an
+8-move scramble with a 7-move solution, where it found 8).
 
 ## Run
 
